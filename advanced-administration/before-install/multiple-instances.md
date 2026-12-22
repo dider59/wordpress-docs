@@ -1,0 +1,116 @@
+---
+title: "Installing Multiple WordPress Instances"
+handbook: "advanced-administration"
+url: "https://developer.wordpress.org/advanced-administration/before-install/multiple-instances/"
+order: 6
+depth: 1
+last_modified: "December 14, 2026"
+source_github: "https://github.com/WordPress/Advanced-administration-handbook/edit/main/before-install/multiple-instances.md"
+prev: "https://developer.wordpress.org/advanced-administration/before-install/in-your-language/"
+next: "https://developer.wordpress.org/advanced-administration/before-install/popular-providers/"
+---
+# Installing Multiple WordPress Instances
+
+If you need multiple WordPress instances, there are three types of installations
+based on system architecture, or a combination of WordPress instances and databases:
+
+ 1. WordPress Multisite Network: a single WordPress instance (with multiple sites created
+    within the same WP instance) sharing a single database instance.
+ 2. Single Database: multiple WordPress instances sharing a single database instance.
+ 3. Multiple Databases: multiple WordPress instances with each instance using its own
+    database instance.
+
+![](https://i0.wp.com/wordpress.org/documentation/files/2022/06/multisite_db_layout-1024x469.jpg?resize=1024%2C469&ssl=1)
+
+Let’s first look at the third type, multiple WordPress instances with multiple databases,
+because it has the same installation process as a single WordPress instance.
+
+## Multiple WordPress Instances with Multiple Databases
+You’ll need a separate [MariaDB](https://wordpress.org/documentation/article/wordpress-glossary/#mariadb)
+or [MySQL](https://wordpress.org/documentation/article/wordpress-glossary/#mysql)
+database for each instance you plan to install. If you have not yet created these,
+[basic instructions are found here](howto-install.md#step-2-create-the-database-and-a-user).
+
+To make sure each WordPress instance connects to the right database you need to
+add that information to the [wp-config.php](../wordpress/wp-config.md)
+file. The lines to change are the following:
+
+```
+define('DB_NAME', 'wordpress');    // The name of the database
+define('DB_USER', 'username');     // Your database username
+define('DB_PASSWORD', 'password'); // The user's password
+define('DB_HOST', 'localhost' );  // The host of the database
+```
+
+`DB_NAME` is the name of the individual database created for that blog hosted on
+the `DB_HOST` database server. If you are using different user logins for each database,
+edit `DB_USER` and `DB_PASSWORD` to reflect this as well.
+
+Upload each [wp-config.php](../wordpress/wp-config.md)
+file to its specific root/installation directory, and run the installation. See
+[Installing WordPress](howto-install.md)
+for more information.
+
+## The Multisite Feature
+If you want multiple sites to use WordPress, you can use the multisite feature to
+create what is referred to as a _network_ of sites. The multisite feature involves
+installing a single WordPress instance and a single database.
+
+The multisite feature appears to be simpler than other types of multiple WordPress
+installations, but there are some considerations and restrictions. Refer to the
+following documents for more detailed information:
+
+ * [Before You Create A Network](../multisite/prepare-network.md)
+ * [Create A Network](../multisite/create-network.md)
+ * [Multisite Network Administration](../multisite/administration.md)
+
+## Multiple WordPress Instances with a Single Database
+As with the multiple-database solution described above, the [wp-config.php](../wordpress/wp-config.md)
+file will vary for each installation. In this case, however, only a single line
+is unique to each blog:
+
+```
+$table_prefix = 'wp_'; // example: 'wp_' or 'b2' or 'mylogin_' 
+```
+
+By default, WordPress assigns the table prefix `wp_` to its database tables, but
+this prefix can be anything you choose. This allows you to create unique identifiers
+for each blog in your database. For example, let’s say you have three blogs to set
+up, with the names _Main_, _Projects_, and _Test_. You should substitute the prefix
+`wp_` in each blog’s
+ [wp-config.php](../wordpress/wp-config.md):
+
+**Main blog:**
+
+```
+$table_prefix = 'main_'; 
+```
+
+**Projects blog:**
+
+```
+$table_prefix = 'projects_'; 
+```
+
+**Test blog:**
+
+```
+$table_prefix = 'test_'; 
+```
+
+As noted, you may use a prefix of your own making. Those provided here are for example
+only.
+
+Upload each [wp-config.php](../wordpress/wp-config.md)
+file to its specific root/installation directory, and run the installation. See
+[Installing WordPress](howto-install.md)
+for more information.
+
+For enhanced security you can also add multiple users to the same database and give
+each WordPress Instance their own database user.
+
+## Multiple Databases, Same Users
+You can use the same userbase for all your blogs on the same domain by defining
+the `CUSTOM_USER_TABLE` and optionally the `CUSTOM_USER_META_TABLE` constants to
+point to the same `wp_your_blog_users` and `wp_your_blog_usermeta` tables.
+ See [Editing wp-config.php/Custom User and Usermeta Tables](../wordpress/wp-config.md#custom-user-and-usermeta-tables).

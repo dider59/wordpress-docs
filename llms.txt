@@ -1,0 +1,103 @@
+# WordPress Developer Documentation (local mirror)
+
+> Local Markdown mirror of 5 developer.wordpress.org handbooks, for LLM context. Start here, open the handbook CONTENTS.md for the full chapter list, then load only the pages you need. Every page carries its source URL in frontmatter.
+
+## Block Editor Handbook
+
+- [Full contents](block-editor/CONTENTS.md): 585 pages in chapter order
+- [Getting Started](block-editor/getting-started/index.md): Welcome to the Getting Started documentation. From setting up your development environment and building your first block to understanding the fundamentals, this section is the perfect starting poin...
+- [Block Development Environment](block-editor/getting-started/devenv/index.md): This guide will help you set up the right development environment to create blocks and other plugins that extend and modify the Block Editor in WordPress.
+- [Fundamentals of Block Development](block-editor/getting-started/fundamentals/index.md): This section provides an introduction to the most relevant concepts in block development. Use the following links to learn more:
+- [How-to Guides](block-editor/how-to-guides/index.md): The new editor is highly flexible, like most of WordPress. You can build custom blocks, modify the editor’s appearance, add special plugins, and much more.
+- [Blocks](block-editor/how-to-guides/block-tutorial/index.md): The purpose of this tutorial is to step through the fundamentals of creating a new block type. Beginning with the simplest possible example, each new section will incrementally build upon the last...
+- [Development Platform](block-editor/how-to-guides/platform/index.md): The Gutenberg Project is not only building a better editor for WordPress, but also creating a platform to build upon. This platform consists of a set of JavaScript packages and tools that you can u...
+- [Create your First App with Gutenberg Data](block-editor/how-to-guides/data-basics/index.md): This tutorial aims to get you comfortable with the Gutenberg data layer. It guides you through building a simple React application that enables the user to manage their WordPress pages. The finishe...
+- [Curating the Editor Experience](block-editor/how-to-guides/curating-the-editor-experience/index.md): Curating the editing experience in WordPress is important because it allows you to streamline the editing process, ensuring consistency and alignment with the site’s style and branding guidelines....
+- [Themes](block-editor/how-to-guides/themes/index.md): The block editor provides a number of options for theme designers and developers, to interact with it, including theme-defined color settings, font size control, and much more.
+- [Widgets](block-editor/how-to-guides/widgets/index.md): The Gutenberg plugin replaces the Widgets Editor screen in WP Admin with a new screen based on the WordPress block editor.
+- [Reference Guides](block-editor/reference-guides/index.md)
+- [Block API Reference](block-editor/reference-guides/block-api/index.md): Blocks are the fundamental element of the editor. They are the primary way in which plugins and themes can register their own functionality and extend the capabilities of the editor.
+- [Core Blocks Reference](block-editor/reference-guides/core-blocks/index.md): This page lists the blocks included in the block-library package.
+- [Hooks Reference](block-editor/reference-guides/filters/index.md): Hooks are a way for one piece of code to interact/modify another piece of code. They provide one way for plugins and themes to interact with the editor, but they’re also used extensively by WordPre...
+- [Interactivity API Reference](block-editor/reference-guides/interactivity-api/index.md): The Interactivity API, introduced in WordPress 6.5, provides a standard way for developers to add interactions to the front end of their blocks. The API is also used in many Core WordPress blocks,...
+- [SlotFills Reference](block-editor/reference-guides/slotfills/index.md): Slot and Fill are components that have been exposed to allow developers to inject items into some predefined places in the Gutenberg admin experience. Please see the SlotFill component docs for mor...
+- [Theme.json Reference](block-editor/reference-guides/theme-json-reference/index.md): This reference guide lists the settings and style properties defined in the theme.json schema. See the theme.json how to guide for examples and guide on how to use the theme.json file in your theme
+- [Component Reference](block-editor/reference-guides/components/index.md): This package includes a library of generic WordPress components to be used for creating common UI elements shared between screens and features of the WordPress dashboard.
+- [Package Reference](block-editor/reference-guides/packages/index.md): WordPress exposes a list of JavaScript packages and tools for WordPress development.
+- [Data Module Reference](block-editor/reference-guides/data/index.md)
+- [Explanations](block-editor/explanations/index.md)
+- [Architecture](block-editor/explanations/architecture/index.md): Let’s look at the big picture and the architectural and UX principles of the block editor and the Gutenberg repository.
+- [User Interface](block-editor/explanations/user-interface/index.md): The Toolbar contains document-level actions: Editor/Select modes, save status, global actions for undo/redo/insert, the settings toggle, and publish options.
+- [Contributor Guide](block-editor/contributors/index.md): Welcome to the Gutenberg Project Contributor Guide. This guide is here to help you get setup and start contributing to the project. If you have any questions, you’ll find us in the #core-editor cha...
+- [Code Contributions](block-editor/contributors/code/index.md): A guide on how to get started contributing code to the Gutenberg project.
+
+## Theme Handbook
+
+- [Full contents](themes/CONTENTS.md): 138 pages in chapter order
+- [Getting Started](themes/getting-started/index.md): Welcome to the Getting Started documentation. This chapter is primarily intended to introduce you to navigating the handbook itself, learning what WordPress themes are, and helping you get your fir...
+- [Core Concepts](themes/core-concepts/index.md): Welcome to the Core Concepts documentation. The goal of this chapter is to introduce you to the foundational concepts necessary for creating your own WordPress block themes.
+- [Global Settings and Styles (theme.json)](themes/global-settings-and-styles/index.md): Welcome to the Global Settings and Styles documentation. In this chapter you will learn everything you need to know about configuring settings, styles, and more via your theme’s theme.json file.
+- [Settings](themes/global-settings-and-styles/settings/index.md): The settings property in theme.json lets you configure a wide range of settings for a WordPress install. It covers everything from color presets, to enabling typography design tools, to layout, and...
+- [Styles](themes/global-settings-and-styles/styles/index.md): The styles property in theme.json lets you configure settings at the global level, for individual elements, and individual blocks. WordPress supports a standard subset of the CSS specification, but...
+- [Templates](themes/templates/index.md): Welcome to the Templates documentation. In this chapter you will learn how the WordPress block template system works, how to build custom templates and parts, and include them in your theme.
+- [Patterns](themes/patterns/index.md): Patterns are one of the most useful tools for theme development, allowing you to reuse groups of blocks across a wide variety of scenarios. Over time, you will likely use patterns more than any oth...
+- [Features](themes/features/index.md): Welcome to the Features documentation. In this chapter, you will learn about various features supported by the WordPress block theming system.
+- [Advanced Topics](themes/advanced-topics/index.md): Welcome to the advanced theme topics documentation. In this chapter, you will learn about some of the more complex features, techniques, and more that are not covered in previous chapters.
+- [Releasing Your Theme](themes/releasing-your-theme/index.md): This section covers the requirements and submission process for releasing your theme into the WordPress Theme Directory. If you’ve followed the instructions in this handbook, your theme is almost r...
+- [Classic themes](themes/classic-themes/index.md): In this section you will find information about developing classic WordPress themes.
+- [Theme Basics](themes/classic-themes/basics/index.md): In this chapter, you’ll begin learning how to build a theme. The anatomy of a theme and its parts will be broken down and explained.
+- [Theme Functionality](themes/classic-themes/functionality/index.md): Now that you’re familiar with the basics of theme development, it’s time to start digging deeper into the world of themes. This section covers all of the basic theme functionality that you’ll need...
+- [Theme Options &#8211; The Customize API](themes/classic-themes/customize-api/index.md): The Customize API (Customizer) is a framework for live-previewing any change to WordPress. It provides a unified interface for users to customize various aspects of their theme and their site, from...
+- [Template Files](themes/classic-themes/templates/index.md): We introduced template files earlier in the handbook. This next section is going to break up the different template files through the post types that they display and provide a more in depth explan...
+- [References](themes/classic-themes/references/index.md): This section contains lists of Template Tags and Conditional Tags.
+- [Credits](themes/credits/index.md)
+
+## Plugin Handbook
+
+- [Full contents](plugins/CONTENTS.md): 103 pages in chapter order
+- [Introduction to Plugin Development](plugins/intro/index.md): Welcome to the Plugin Developer Handbook. Whether you’re writing your first plugin or your fiftieth, we hope this resource helps you write the best plugin possible.
+- [Plugin Basics](plugins/plugin-basics/index.md): To get started creating a new plugin, follow the steps below.
+- [Plugin Security](plugins/security/index.md): This content has been moved to the Security page in the Common APIs Handbook.
+- [Hooks](plugins/hooks/index.md): Hooks are a way for one piece of code to interact/modify another piece of code at specific, pre-defined spots. They make up the foundation for how plugins and themes interact with WordPress Core, b...
+- [Privacy](plugins/privacy/index.md): Are you writing a plugin that handles personal data – things like names, addresses, and other things that can be used to identify a person? You’ll want to take care with that data and protect the p...
+- [Administration Menus](plugins/administration-menus/index.md): Administration Menus are the interfaces displayed in WordPress Administration. They allow you to add option pages for your plugin.
+- [Shortcodes](plugins/shortcodes/index.md): As a security precaution, running PHP inside WordPress content is forbidden; to allow dynamic interactions with the content, Shortcodes were presented in WordPress version 2.5.
+- [Settings](plugins/settings/index.md): WordPress provides two core APIs to make the administrative interfaces easy to build, secure, and consistent with the design of WordPress Administration.
+- [Metadata](plugins/metadata/index.md): Metadata is information about information. In the case of WordPress, it’s information associated with posts, users, comments and terms.
+- [Custom Post Types](plugins/post-types/index.md): WordPress stores the Post Types in the posts table allowing developers to register Custom Post Types along the ones that already exist.
+- [Taxonomies](plugins/taxonomies/index.md): A Taxonomy is a fancy word for the classification/grouping of things. Taxonomies can be hierarchical (with parents/children) or flat.
+- [Users](plugins/users/index.md): A User is an access account with corresponding capabilities within the WordPress installation. Each WordPress user has, at the bare minimum, a username, password and email address.
+- [REST API](plugins/rest-api/index.md): WordPress 4.4 introduced the infrastructure for a REST API. The REST API provides an easy way to get data into and out of WordPress. Data can be retrieved and stored by sending HTTP requests to the...
+- [JavaScript](plugins/javascript/index.md): JavaScript is an important component in many WordPress plugins. WordPress comes with a variety of JavaScript libraries bundled with core. One of the most commonly-used libraries in WordPress is jQu...
+- [Cron](plugins/cron/index.md): WP-Cron works by checking, on every page load, a list of scheduled tasks to see what needs to be run. Any tasks due to run will be called during that page load.
+- [Internationalization](plugins/internationalization/index.md): Read further on “How to Internationalize your Plugin“.
+- [The WordPress.org Plugin Directory](plugins/wordpress-org/index.md): WordPress.org offers free hosting to anyone who wishes to develop a plugin in our directory.
+- [Developer Tools](plugins/developer-tools/index.md): There are a wide variety of tools available to help with plugin development. Some of them are run in your development environment (xdebug, PHPCS, etc), but there are also some excellent tools that...
+
+## Common APIs Handbook
+
+- [Full contents](apis/CONTENTS.md): 45 pages in chapter order
+- [Hooks](apis/hooks/index.md): Hooks are a way for one piece of code to interact/modify another piece of code at specific, pre-defined spots.
+- [Abilities API](apis/abilities-api/index.md): The Abilities API is only available for WordPress 6.9 and above.
+- [Internationalization](apis/internationalization/index.md): While making your code translatable is called Internationalization, the act of translating it and adapting the strings to a specific location is called Localization. Read more about Localization in...
+- [Making HTTP requests](apis/making-http-requests/index.md): Very often we need to make HTTP requests from our theme or plugin, for example when we need to fetch data from an external API. Luckily WordPress has many helper functions to help you do that.
+- [Security](apis/security/index.md): Congratulations, your code works! But is it safe?
+
+## Advanced Administration Handbook
+
+- [Full contents](advanced-administration/CONTENTS.md): 75 pages in chapter order
+- [Before You Install](advanced-administration/before-install/index.md): Before installing WordPress, you need to check that your web hosting provider fulfills the necessary software and conditions. Also, you must have access to the server and some tools.
+- [Server configuration](advanced-administration/server/index.md): Server configuration covers the hosting environment that runs WordPress. This includes the web server, file and directory permissions, database tools, email delivery, domain routing, and hosting co...
+- [Web servers](advanced-administration/server/web-server/index.md): The web server is a piece of software that accepts user web requests and serves them the appropriate result. Many different web servers run on other operation systems. Generally, if your web server...
+- [WordPress configuration](advanced-administration/wordpress/index.md)
+- [Upgrading / Migration](advanced-administration/upgrade/index.md)
+- [Updating WordPress using FTP](advanced-administration/upgrade/ftp/index.md): 1. Use the file manager provided by your host’s control panel. 2. Use an FTP, FTPS, or SFTP client.
+- [WordPress Multisite / Network](advanced-administration/multisite/index.md): WordPress Multisite is a feature of WordPress that enables you to create several instances of WordPress managed within one installation. You need to have rewrites enabled to use multisite. Check th...
+- [Network Admin](advanced-administration/multisite/admin/index.md): The Network Admin link appears only after you Create A Network, and only for Super Admins. To reach it, open the My Sites menu in the Toolbar (at the left in left-to-right languages) and choose Net...
+- [Plugins](advanced-administration/plugins/index.md)
+- [Security](advanced-administration/security/index.md): The goal of the page is to inform users who manage a WordPress site about general security best practices both in terms of environment level items, such as file permissions, as well as application-...
+- [Backups](advanced-administration/security/backup/index.md): Your WordPress database contains every post, every comment and every link you have on your blog. If your database gets erased or corrupted, you stand to lose everything you have written. There are...
+- [Hardening WordPress](advanced-administration/security/hardening/index.md): Security in WordPress is taken very seriously, but as with any other system there are potential security issues that may arise if some basic security precautions aren’t taken. This article will go...
+- [Performance / Optimization](advanced-administration/performance/index.md)
+- [Debugging WordPress](advanced-administration/debug/index.md): Debugging is an essential part of website development and a crucial step in ensuring a smooth and reliable experience for users. Debugging refers to the process of finding and fixing errors or issu...
+- [Resources for Building on WordPress](advanced-administration/resources/index.md): As you design your WordPress theme or build a plugin, you will be using a combination of HTML, CSS, PHP, and JavaScript (JS).

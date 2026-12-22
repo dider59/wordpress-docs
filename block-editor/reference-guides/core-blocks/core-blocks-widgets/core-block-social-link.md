@@ -1,0 +1,104 @@
+---
+title: "Social Icon"
+handbook: "block-editor"
+url: "https://developer.wordpress.org/block-editor/reference-guides/core-blocks/core-blocks-widgets/core-block-social-link/"
+order: 206
+depth: 3
+last_modified: "December 21, 2026"
+source_github: "https://github.com/WordPress/gutenberg/edit/trunk/packages/block-library/src/social-link/README.md"
+prev: "https://developer.wordpress.org/block-editor/reference-guides/core-blocks/core-blocks-widgets/core-block-shortcode/"
+next: "https://developer.wordpress.org/block-editor/reference-guides/core-blocks/core-blocks-widgets/core-block-social-links/"
+---
+# Social Icon
+
+The Social Icon is a foundational block that displays various icons linking to different
+social profiles or sites. Each social service is registered as a variation of this
+block.
+
+## Adding new social icons
+The core maintains certain standards for adding new social icons. To add a new variation
+to WordPress, it must be well-established and popular.
+
+To evaluate if a social service should be added, contributors will consider the
+following factors:
+
+ * Is the service popular enough for core developers to have heard of it before?
+   Is it “mainstream?”
+ * How long has the service been online?
+ * Does it have a Wikipedia article?
+ * Is there a plugin adding social icons in the repository that includes the services
+   in question and has a considerable number of active installations?
+ * Is this social service frequently requested?
+
+## Adding custom social icons
+Starting from WordPress 6.9, it’s possible to add custom social icons to your site.
+See:
+
+ * Pull Request that introduced custom social icons – [#70261](https://github.com/WordPress/gutenberg/pull/70261).
+ * Developer Blog tutorial for custom social icons – [Registering custom social icons in WordPress 6.9](https://developer.wordpress.org/news/2025/08/registering-custom-social-icons-in-wordpress-6-9/).
+
+ Display an icon linking to a social profile or site.
+
+ * **Name:** `core/social-link`
+ * **Category:** [widgets](index.md)
+ * **API Version:** [3](../../block-api/block-api-versions/index.md)
+ * **Block Type:** [Dynamic](../../../getting-started/fundamentals/static-dynamic-rendering.md)
+   (server-rendered)
+
+## Block Relationships
+**[Parent](../../block-api/block-metadata.md#parent)
+blocks (direct):**
+ – [`core/social-links`](core-block-social-links.md)
+
+## Attributes
+_Defined via the [`attributes`](../../block-api/block-attributes.md)
+property in block.json._
+
+| Attribute | [Type](../../block-api/block-attributes.md#type-validation) | [Default](../../block-api/block-attributes.md#default-value) | Description |
+| ---       | --- | --- | --- |
+| `url`     | `string` | — | [Role](../../block-api/block-attributes.md#role): `content` |
+| `service` | `string` | — | — |
+| `label`   | `string` | — | [Role](../../block-api/block-attributes.md#role): `content` |
+| `rel`     | `string` | — | — |
+
+## Supports
+_Defined via the [`supports`](../../block-api/block-supports.md)
+property in block.json._
+
+ * [`anchor`](../../block-api/block-supports.md#anchor):
+   `true`
+ * [`reusable`](../../block-api/block-supports.md#reusable):
+   `false`
+ * [`html`](../../block-api/block-supports.md#html):
+   `false`
+ * [`interactivity`](../../block-api/block-supports.md#interactivity):
+    - `clientNavigation`: `true`
+
+## Context
+_Defined via the [`usesContext` and `providesContext`](../../block-api/block-context.md)
+properties in block.json._
+
+**Uses context:**
+
+ * `openInNewTab`
+ * `showLabels`
+ * `iconColor`
+ * `iconColorValue`
+ * `iconBackgroundColor`
+ * `iconBackgroundColorValue`
+
+## Block Markup
+This is a [**dynamic block**](../../../getting-started/fundamentals/static-dynamic-rendering.md).
+It is rendered on the server and does not save HTML in post content.
+
+In post content, it is stored as a block comment:
+
+```html
+<!-- wp:social-link {"service":"spotify","url":"https://example.com/"} /-->
+```
+
+## Source
+ * [block.json](https://github.com/WordPress/gutenberg/tree/trunk/packages/block-library/src/social-link/block.json)
+   ([reference](../../block-api/block-metadata.md))
+ * [Source directory](https://github.com/WordPress/gutenberg/tree/trunk/packages/block-library/src/social-link/)
+   — browse the `edit` and `save` source files, `index.php`, and more.
